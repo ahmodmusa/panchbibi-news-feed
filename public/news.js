@@ -1,11 +1,11 @@
 /**
  * Panchbibi News Feed - Client-side fallback feed
- * Generated: 2026-12-09T19:46:27.757Z
+ * Generated: 2026-12-10T12:17:35.963Z
  * Total items: 100
  */
 (function() {
   window.PANCHBIBI_NEWS_FEED = {
-  "generatedAt": "2026-12-09T19:46:27.757Z",
+  "generatedAt": "2026-12-10T12:17:35.963Z",
   "count": 100,
   "sources": 8,
   "items": [
@@ -16,9 +16,31 @@
       "source": "Jobabdihi",
       "publishedAt": null,
       "imageUrl": "https://www.jobabdihi.com/2026/12/09/JD_58.1796812021.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
+    },
+    {
+      "id": "jobabdihi--news-128975",
+      "title": "পাঁচবিবিতে আন্তর্জাতিক মানবাধিকার দিবসে র্যালি ও আলোচনা সভা",
+      "url": "https://www.jobabdihi.com/news/128975",
+      "source": "Jobabdihi",
+      "publishedAt": "2026-12-10T09:03:00.000Z",
+      "imageUrl": "https://www.jobabdihi.com/2026/12/10/JD_58.1796893380.jpg",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
+      "locationMatch": "panchbibi",
+      "sourceType": "category"
+    },
+    {
+      "id": "dailyinqilab--bangladesh-news-972957",
+      "title": "পাঁচবিবিতে বেগম রোকেয়া দিবস উপলক্ষে আলোচনা সভা ও ৫ অদম্য নারীকে সম্মাননা প্রদান",
+      "url": "https://dailyinqilab.com/bangladesh/news/972957",
+      "source": "Daily Inqilab",
+      "publishedAt": "2026-12-10T06:32:59.000Z",
+      "imageUrl": null,
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
+      "locationMatch": "panchbibi",
+      "sourceType": "search"
     },
     {
       "id": "jobabdihi--news-128851",
@@ -38,7 +60,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-12-09T00:00:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-12/11_1796750888.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -49,7 +71,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-12-09T00:00:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-12/06_1796566100.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -60,7 +82,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-12-09T00:00:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-12/23_1796661278.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -71,7 +93,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-12-09T00:00:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-12/_1796224885.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -82,7 +104,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-12-09T00:00:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-12/10_1796485091.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -126,7 +148,7 @@
       "source": "Daily Inqilab",
       "publishedAt": "2026-12-07T12:47:45.000Z",
       "imageUrl": null,
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -148,7 +170,7 @@
       "source": "Daily Bangladesh",
       "publishedAt": "2026-12-05T15:08:00.000Z",
       "imageUrl": "https://dbs3.sgp1.cdn.digitaloceanspaces.com/imgAll/2026December/videocapture-20261205-141718-1796461650.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -159,7 +181,7 @@
       "source": "Dhaka Post",
       "publishedAt": "2026-12-05T10:16:37.000Z",
       "imageUrl": "https://cdn.dhakapost.com/media/imgAll/BG/2026December/awami-league-leader-arrest-in-jaipurhat-bogura-20261205161637.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -170,7 +192,7 @@
       "source": "Kalbela",
       "publishedAt": "2026-12-05T00:00:00+06:00",
       "imageUrl": "https://www.kalbela.com/cache-images/news_photos/2026/12/05/resize-600x315x1x0-image_357453_1796465117.webp",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -181,7 +203,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-12-01T15:31:57.812Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%AA%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B0-59cbef.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -192,7 +214,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-11-30T18:32:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-11/2_Arest_1796041924.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -214,7 +236,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-11-29T22:47:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-11/23_1795970876.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -236,7 +258,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-11-27T20:00:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-11/02_1795788051.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -247,7 +269,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-11-27T19:30:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-11/02_1795784184.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -258,7 +280,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-11-27T10:06:31.948Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%AC%E0%A6%BF%E0%A6%AC%E0%A6%BF-eadde6.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -269,7 +291,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-11-27T10:00:21.544Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/%E0%A6%95%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%A5%E0%A6%B0-5f4fa1.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -280,7 +302,7 @@
       "source": "Daily Inqilab",
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "imageUrl": null,
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -302,7 +324,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-11-24T22:41:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-11/19_1795538466.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -335,7 +357,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-11-17T18:37:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-11/01_1794919053.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -357,7 +379,7 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-11-17T11:57:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-11/Rakibul Edit's (7)_1794895048.png",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -379,7 +401,7 @@
       "source": "Daily Inqilab",
       "publishedAt": "2026-11-16T17:58:57.000Z",
       "imageUrl": null,
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -390,18 +412,18 @@
       "source": "Daily Karatoa",
       "publishedAt": "2026-11-16T18:21:00+06:00",
       "imageUrl": "https://www.dailykaratoa.com/watermarked?source=images/2026-11/00_1794831678.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
     {
-      "id": "dailyinqilab-U9QSmNjTHVaRnY5N3dSbXhpNGcyOFE",
+      "id": "dailyinqilab--bangladesh-news-963253",
       "title": "পাঁচবিবিতে পতিত জমি ও রাস্তার ধারে তিল চাষে আগ্রহ বাড়ছে",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEeW5BNHZsQ1JGZUczRUV2bjBFanpGNUJjM1A0VHF6SGlFcDM4dENaN1BPZk9Vd3lVcWlVSEw0QllXdW1oRU9QSmNjTHVaRnY5N3dSbXhpNGcyOFE?oc=5",
+      "url": "https://dailyinqilab.com/bangladesh/news/963253",
       "source": "Daily Inqilab",
       "publishedAt": "2026-11-16T08:00:00.000Z",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "imageUrl": null,
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -412,7 +434,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-11-15T16:03:29.648Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/train-dead.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -434,7 +456,7 @@
       "source": "Daily Inqilab",
       "publishedAt": "2026-11-11T08:00:00.000Z",
       "imageUrl": null,
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -456,7 +478,7 @@
       "source": "Daily Inqilab",
       "publishedAt": "2026-11-07T08:00:00.000Z",
       "imageUrl": null,
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -467,7 +489,7 @@
       "source": "Daily Inqilab",
       "publishedAt": "2026-11-06T08:00:00.000Z",
       "imageUrl": null,
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -478,7 +500,7 @@
       "source": "Kalbela",
       "publishedAt": "2026-11-06T00:00:00+06:00",
       "imageUrl": "https://www.kalbela.com/cache-images/news_photos/2026/11/06/resize-600x315x1x0-image_347020_1793970308.png",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -489,7 +511,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-11-05T15:22:52.627Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/pasbibib-80e0d3.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -500,7 +522,7 @@
       "source": "Daily Inqilab",
       "publishedAt": "2026-11-04T08:00:00.000Z",
       "imageUrl": null,
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -522,7 +544,7 @@
       "source": "Dhaka Post",
       "publishedAt": "2026-11-01T18:46:26.000Z",
       "imageUrl": "https://cdn.dhakapost.com/media/imgAll/BG/2026November/jaipurhat-20261102004626.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -533,7 +555,7 @@
       "source": "Daily Inqilab",
       "publishedAt": "2026-11-01T07:00:00.000Z",
       "imageUrl": null,
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -577,7 +599,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-10-26T13:05:59.604Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/adalot_KUmxxbv.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -610,7 +632,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-10-25T11:39:36.967Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/%E0%A6%9C%E0%A7%9F%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%B9%E0%A6%BE%E0%A6%9F-af6ca3.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -632,7 +654,7 @@
       "source": "Kalbela",
       "publishedAt": "2026-10-25T00:00:00+06:00",
       "imageUrl": "https://www.kalbela.com/cache-images/news_photos/2026/10/25/resize-600x315x1x0-image_342719_1792940222.png",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -687,7 +709,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-10-20T15:21:53.318Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/Untitled-11_kCuZdBM.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -731,7 +753,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-10-14T15:41:29.877Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/pcbb-hty.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -852,7 +874,7 @@
       "source": "Prothom Alo",
       "publishedAt": "2026-10-06T10:09:17.407Z",
       "imageUrl": "https://media.prothomalo.com/prothomalo-bangla/2026-10-06/qb1iqvvh/joypurhat.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "api"
     },
@@ -885,7 +907,7 @@
       "source": "Dhaka Post",
       "publishedAt": "2026-10-06T01:58:14.000Z",
       "imageUrl": "https://cdn.dhakapost.com/media/imgAll/BG/2026October/sar-millo-krishoker-barite-20261006075814.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -896,7 +918,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-10-05T16:07:33.647Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/image_tugqyEu.png",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -995,7 +1017,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-09-29T11:36:59.679Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/adalot_KUmxxbv.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -1039,18 +1061,18 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-09-27T08:03:16.727Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/Dead-mtdh.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
     {
-      "id": "dailyinqilab-UlHQ1BwMm1UQnN4YTgzazhSMTE2Q2s",
+      "id": "dailyinqilab--bangladesh-news-944779",
       "title": "পাঁচবিবিতে শসা ক্ষেতের বৈদ্যুতিক তারে জড়িয়ে যুবকের মৃত্যু",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsYzZTcXB0M18zUFc4eGh0ZnZhQzFDMlBESDFXUklqNEtPd2NpTTkxZnR3TDBnb2YwaGs2VkNCMVA0azBldUlHQ1BwMm1UQnN4YTgzazhSMTE2Q2s?oc=5",
+      "url": "https://dailyinqilab.com/bangladesh/news/944779",
       "source": "Daily Inqilab",
       "publishedAt": "2026-09-27T07:00:00.000Z",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "discoveredAt": "2026-11-30T05:24:58.273Z",
+      "imageUrl": null,
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "search"
     },
@@ -1072,7 +1094,7 @@
       "source": "Ajker Patrika",
       "publishedAt": "2026-09-26T11:02:08.789Z",
       "imageUrl": "https://images.ajkerpatrika.com/original_images/Joypurr.jpg",
-      "discoveredAt": "2026-12-09T19:46:27.757Z",
+      "discoveredAt": "2026-12-10T12:17:35.963Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     },
@@ -1084,28 +1106,6 @@
       "publishedAt": "2026-09-19T13:57:22.000Z",
       "imageUrl": "https://www.jobabdihi.com/2026/09/19/JD_87.1789826242.jpg",
       "discoveredAt": "2026-09-28T22:48:32.888Z",
-      "locationMatch": "panchbibi",
-      "sourceType": "category"
-    },
-    {
-      "id": "dailyinqilab--bangladesh-news-941903",
-      "title": "পাঁচবিবি ঐতিহ্যবাহী গ্রামীণ লাঠি খেলা অনুষ্ঠিত",
-      "url": "https://dailyinqilab.com/bangladesh/news/941903",
-      "source": "Daily Inqilab",
-      "publishedAt": "2026-09-19T11:50:00.000Z",
-      "imageUrl": null,
-      "discoveredAt": "2026-11-25T16:33:48.574Z",
-      "locationMatch": "panchbibi",
-      "sourceType": "search"
-    },
-    {
-      "id": "jobabdihi--news-124515",
-      "title": "‎মামলায় খালাস পেয়ে পাঁচবিবিতে বি এম কলেজের অধ্যক্ষ শাহিনুরের সংবাদ সম্মেলন",
-      "url": "https://www.jobabdihi.com/news/124515",
-      "source": "Jobabdihi",
-      "publishedAt": "2026-09-17T08:04:05.000Z",
-      "imageUrl": "https://www.jobabdihi.com/2026/09/17/JD_58.1789632245.jpg",
-      "discoveredAt": "2026-09-27T02:47:51.924Z",
       "locationMatch": "panchbibi",
       "sourceType": "category"
     }
